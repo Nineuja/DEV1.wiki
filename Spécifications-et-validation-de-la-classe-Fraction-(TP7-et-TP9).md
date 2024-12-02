@@ -2,11 +2,13 @@
 
 ## TP7 : Classe Fraction
 
-Voici le [lien](https://github.com/Nineuja/DEV1/blob/main/TP7.py) du code de l'implémentation de la classe fraction. Les surcharges d'opérateurs supplémentaires n'ont pas été implémentées
+Voici le [lien](https://github.com/Nineuja/DEV1/blob/main/TP7.py) du code de l'implémentation de la classe fraction. Les surcharges d'opérateurs supplémentaires (Bonus) n'ont pas été implémentées
 
 Les fractions sont simplifiées directement à l'initialisation. Donc en aucun cas, une fraction ne devrait apparaître sous une forme non simplifiée.
 
 ## TP9 : Validation
+
+## J'ai générer une grosse partie des tests grâce à ChatGpt en filtrant les tests par moi même. Le tableau en MarkDown est aussi généré par ChatGpt sur une base faites main. Les tests de TypeError ne sont fait qu'au niveau de l'init, suivant les pré-conditions et les erreurs de divisio par zéro sot déjà gérées, en amont, dans l'init.
 
 | **Méthode**              | **Valeurs de test**                   | **Retour des tests**                     |
 |--------------------------|---------------------------------------|------------------------------------------|
