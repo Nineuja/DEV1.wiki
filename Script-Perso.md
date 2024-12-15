@@ -91,9 +91,9 @@ Ces fonctionnalités SMART montrent que le script CSVMerger est bien conçu pour
 ![4 exemple mauvais de prompt](https://github.com/user-attachments/assets/f4e9c315-3651-4b89-b9af-9ee34d6a0967)
 - J'ai aussi eu plein de mauvaise génération, mais généralement, le problème venait d'entre la chaise et le clavier.
 - En dernier ce que j'ai à dire, c'est qu'il faut bien tester le script en entier. J'ai eu des micros erreurs de logiques, que j'ai patché en 2 heures car avec l'IA, on a très vite l'habitude de vérifier le code mais pas toujours en profondeur.
-_ Enfin au niveau de l'utilisation de Claude AI, J'ai eu le problème que le nombre de prompts est limité en version gratuite, ce qui m'a posé des problèmes notamment dans des moments critiques de débug.
+_ Enfin au niveau de l'utilisation de Claude AI, J'ai eu le problème que le nombre de prompts est limité en version gratuite, ce qui m'a posé des problèmes notamment dans des moments critiques de debug.
 
 
-
+[Lien de la vidéo explicative](https://youtu.be/s0fsK0WTV54)
 
 
