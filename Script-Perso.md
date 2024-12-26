@@ -1,6 +1,7 @@
 ### Vandermeulen Arnaud 2TM1
 
 ### [Dossier Code source](https://github.com/Nineuja/DEV1/tree/main/Script%20Perso) 
+### [Lien de la vidéo explicative](https://youtu.be/s0fsK0WTV54)
 
 # Fonctionnalités SMART (générées par Claude AI)
 Fusion de fichiers CSV
@@ -94,6 +95,6 @@ Ces fonctionnalités SMART montrent que le script CSVMerger est bien conçu pour
 _ Enfin au niveau de l'utilisation de Claude AI, J'ai eu le problème que le nombre de prompts est limité en version gratuite, ce qui m'a posé des problèmes notamment dans des moments critiques de debug.
 
 
-[Lien de la vidéo explicative](https://youtu.be/s0fsK0WTV54)
+
 
 
